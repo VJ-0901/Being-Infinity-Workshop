@@ -1,5 +1,6 @@
 body{
     margin: 0px;
+    background-color:rgb(233, 221, 221);
 }
 .card{
     border-color: black;
@@ -23,7 +24,7 @@ body{
     padding:5px;
 }
 .card button:hover{
-    background-color: bisque;
+    background-color:darkgoldenrod;
     cursor: pointer;
 }
 .navbar {
@@ -44,5 +45,5 @@ body{
 .navbar a:hover {
     color:blueviolet;
     cursor: pointer;
-    background-color: burlywood;
+    background-color: rgb(233, 143, 25);
 }
